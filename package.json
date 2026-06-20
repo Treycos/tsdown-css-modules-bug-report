@@ -1,11 +1,11 @@
 {
-  "name": "tsdown-starter-stackblitz",
+  "name": "tsdown-css-modules-bug-report",
   "version": "0.0.0",
   "packageManager": "pnpm@11.8.0",
-  "description": "tsdown starter for StackBlitz",
+  "description": "tsdown starter",
   "type": "module",
   "license": "MIT",
-  "author": "Kevin Deng <sxzz@sxzz.moe>",
+  "author": "Treycos",
   "files": [
     "dist"
   ],
@@ -19,6 +19,7 @@
     "dev": "tsdown --watch"
   },
   "devDependencies": {
+    "@tsdown/css": "latest",
     "tsdown": "latest",
     "typescript": "^6.0.3"
   },
